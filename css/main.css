@@ -21,22 +21,36 @@ nav a:hover {
 }
 
 body {
-    font-family: system-ui, sans-serif;
+    font-family:'fangsong', Arial, sans-serif;
     font-size: 1.125rem;
     line-height: 1.5;
     color: darkslategray;
-    background-color: whitesmoke;
+}
+h1{
+    font-size: 3rem;
+}
+h2{
+    font-size: 2rem;
 }
 a {
     color: steelblue;
 }
 .dexter {
     display: block;
-    max-width: 100%;
+    max-width: 35%;
     height: auto;
 }
 .kel {
     display: block;
-    max-width: 100%;
+    max-width: 150%;
     height: auto;
+}
+header, footer {
+    background-color: lawngreen;
+}
+nav a{
+    text-transform: uppercase;
+    font-weight: bold;
+    text-decoration: none;
+    font-style: italic;
 }
