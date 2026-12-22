@@ -6,6 +6,20 @@
     font-weight: 400;
     src: url('../fonts/vast-shadow-v21-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
+:root {
+    --couleur-principale: #00796B;
+}
+
+h1,h2,nav a{
+    color: var(--couleur-principale);
+    font-weight: 700;
+    text-decoration: none;
+}
+nav a:hover {
+    color: #2b2118;
+    text-decoration: underline;
+}
+
 body {
     font-family: system-ui, sans-serif;
     font-size: 1.125rem;
